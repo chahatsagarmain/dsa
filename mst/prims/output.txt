@@ -1,0 +1,9 @@
+here
+Enter number of edges
+Enter number of nodes
+Enter node1 , node2 , weight of node
+Enter node1 , node2 , weight of node
+Enter node1 , node2 , weight of node
+Enter node1 , node2 , weight of node
+Enter node1 , node2 , weight of node
+6
