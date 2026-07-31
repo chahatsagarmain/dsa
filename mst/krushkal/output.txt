@@ -1,0 +1,8 @@
+Enter number of edges
+Enter number of nodes
+Enter u , v , wt
+Enter u , v , wt
+Enter u , v , wt
+Enter u , v , wt
+Enter u , v , wt
+6
